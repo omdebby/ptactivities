@@ -1,0 +1,3 @@
+Title: Network Ready, CCNA and CyberPatriot Prep
+This repository contains .pka files created by me, Om Debnath, to help CTE students excel in computer networking using Cisco Packet Tracer. Each lab has a set of instructions to follow and covers a wide variety of networking topics that are seen on both the CyberPatriot competition and the CCNA 200-301 exam. 
+Instructions to use: Download the .pka file to your computer, then launch the activity with Cisco Packet Tracer 8.2.2 and login to your netacad.com account using the "Skills for All" button. Then, follow the instructions provided and use the "Check Activity" button to see your progress and what you still need to do. If all of the instructions are followed with the correct commands, you should receive 100% completion.
